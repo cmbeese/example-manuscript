@@ -1,0 +1,69 @@
+---
+title: "An Example Publication-Ready Repository for Marine Ecology"
+author:
+  - "First Author"
+  - "Second Author"
+date: "2026-04-29"
+output: html_document
+bibliography: references.bib
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+```
+
+# Abstract
+
+This document illustrates how manuscript text can live alongside code, data,
+and generated outputs in a repository structured for transparency and
+reproducibility. The example follows recommendations for project organization,
+version control, and computational reproducibility described by @wilson2017,
+@lowndes2017, @mathmarecol2026, and @cuddington2022.
+
+# Introduction
+
+Well-organized repositories reduce friction during manuscript preparation, peer
+review, lab handoff, and later project reuse. For marine ecology and fisheries
+projects, a clear distinction between raw data, processed data, analysis
+scripts, and manuscript files is especially useful when multiple people
+contribute over time.
+
+# Methods
+
+The example analysis uses a synthetic survey dataset stored in `data/raw/`.
+Data are cleaned with `scripts/01_clean_data.R`, summarized with
+`scripts/02_fit_models.R`, and visualized with `scripts/03_make_figures.R`.
+Package versions are managed with `renv`, and the scripts are written in a
+tidyverse style that is easy for collaborators to review and modify.
+
+# Results
+
+After running the workflow, include figures and tables produced by the analysis
+scripts here.
+
+```{r habitat-summary}
+habitat_summary <- readr::read_csv(
+  "../results/habitat_summary.csv",
+  show_col_types = FALSE
+)
+
+knitr::kable(habitat_summary)
+```
+
+```{r figure-example, fig.width=7, fig.height=5}
+knitr::include_graphics("../outputs/figures/cpue_by_habitat.png")
+```
+
+
+# Discussion
+
+In a real repository, this section would interpret the scientific findings. In
+this example, its purpose is to show where manuscript narrative fits relative
+to code and outputs.
+
+# Data availability
+
+Replace this section with your project's real data availability statement,
+including any archive DOI, embargo information, or access restrictions.
+
+# References

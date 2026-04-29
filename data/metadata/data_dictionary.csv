@@ -1,0 +1,9 @@
+variable,type,description,units
+site,character,Sampling location name,NA
+habitat,character,Habitat category surveyed,NA
+year,integer,Survey year,year
+cpue,numeric,Catch per unit effort from the survey,fish per standardized tow
+sst_c,numeric,Sea surface temperature at the time of survey,degrees C
+richness,integer,Observed species richness during the survey,species count
+survey_id,integer,Unique row identifier assigned during data cleaning,unitless
+standardized_cpue,numeric,CPUE divided by the dataset mean,unitless

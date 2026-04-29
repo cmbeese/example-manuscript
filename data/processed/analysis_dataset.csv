@@ -1,0 +1,13 @@
+site,habitat,year,cpue,sst_c,richness,survey_id,standardized_cpue
+Cascade Head,Seagrass,2022,9,12.1,10,3,0.697
+Cascade Head,Kelp,2022,13,11.3,12,2,1.006
+Cascade Head,Reef,2022,18,11.9,14,1,1.394
+Yaquina,Seagrass,2022,8,12.5,9,6,0.619
+Yaquina,Kelp,2022,12,11.8,11,5,0.929
+Yaquina,Reef,2022,16,12.4,13,4,1.239
+Cascade Head,Seagrass,2023,10,12.4,10,9,0.774
+Cascade Head,Kelp,2023,14,11.6,12,8,1.084
+Cascade Head,Reef,2023,20,12.2,15,7,1.548
+Yaquina,Seagrass,2023,7,12.7,8,12,0.542
+Yaquina,Kelp,2023,11,12,11,11,0.852
+Yaquina,Reef,2023,17,12.8,13,10,1.316

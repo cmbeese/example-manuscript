@@ -1,0 +1,7 @@
+year,habitat,n_surveys,mean_cpue,sd_cpue,mean_richness
+2022,Seagrass,2,8.5,0.71,9.5
+2022,Kelp,2,12.5,0.71,11.5
+2022,Reef,2,17,1.41,13.5
+2023,Seagrass,2,8.5,2.12,9
+2023,Kelp,2,12.5,2.12,11.5
+2023,Reef,2,18.5,2.12,14

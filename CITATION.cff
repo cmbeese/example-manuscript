@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository structure in a manuscript or teaching material, please cite it."
+title: "Example Manuscript Repository"
+type: software
+authors:
+  - family-names: Beese
+    given-names: Chelsey
+repository-code: "https://github.com/cmbeese/example-manuscript"
+license: MIT
+version: 1.0.0
+date-released: 2026-04-29
+abstract: >-
+  An example publication-ready repository for marine ecology and fisheries
+  workflows, including manuscript, data, results, and reproducible analysis
+  scripts.
+keywords:
+  - marine ecology
+  - fisheries
+  - reproducibility
+  - manuscript workflow
